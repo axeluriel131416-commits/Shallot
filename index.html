@@ -2,84 +2,68 @@
 <html lang="es">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sazonadores Chef Shallot</title>
+<title>Sazonadores Shallot</title>
 
 <style>
-
 body{
-    margin:0;
-    font-family: Arial, sans-serif;
-    background: linear-gradient(135deg,#ff9966,#ff5e62);
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#ffb347,#ffcc33);
+margin:0;
+text-align:center;
 }
 
 header{
-    text-align:center;
-    padding:30px;
+background:#222;
+color:white;
+padding:20px;
 }
 
 .logo{
-    width:220px;
+width:200px;
+border-radius:20px;
 }
 
-h1{
-    color:white;
-    font-size:40px;
+section{
+background:white;
+margin:30px;
+padding:20px;
+border-radius:15px;
+box-shadow:0 5px 10px rgba(0,0,0,0.2);
 }
 
-.contenedor{
-    width:85%;
-    margin:auto;
-    display:grid;
-    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
-    gap:20px;
-    padding-bottom:40px;
-}
-
-.tarjeta{
-    background:white;
-    padding:20px;
-    border-radius:15px;
-    box-shadow:0px 10px 25px rgba(0,0,0,0.25);
-}
-
-.tarjeta h2{
-    color:#e65100;
+h2{
+color:#d35400;
 }
 
 ul{
-    padding-left:20px;
+list-style:none;
+padding:0;
+}
+
+li{
+padding:5px;
 }
 
 .recomendado{
-    margin-top:10px;
-    font-weight:bold;
-    color:#444;
+font-weight:bold;
+color:#2c3e50;
 }
-
-footer{
-    text-align:center;
-    color:white;
-    padding:20px;
-}
-
 </style>
+
 </head>
 
 <body>
 
 <header>
-
-<img src="logo.jpeg" class="logo" alt="Logo Chef Shallot">
-<h1>Sazonadores Chef Shallot</h1>
-
+<h1>Sazonadores Shallot</h1>
+<img src="logo.jpeg" class="logo">
+<p>Mezclas especiales para mejorar el sabor de tus comidas</p>
 </header>
 
-<div class="contenedor">
-
-<div class="tarjeta">
+<section id="pollo">
 <h2>Sazonador de Pollo</h2>
-<p><b>Ingredientes:</b></p>
+
+<h3>Ingredientes</h3>
 <ul>
 <li>Pimienta negra molida</li>
 <li>Tomillo seco</li>
@@ -89,12 +73,15 @@ footer{
 <li>Laurel en polvo</li>
 <li>Comino</li>
 </ul>
-<p class="recomendado">Recomendado para: Cerdo y Pollo</p>
-</div>
 
-<div class="tarjeta">
+<p class="recomendado">Recomendable para: Cerdo y Pollo</p>
+</section>
+
+
+<section id="res">
 <h2>Sazonador de Res</h2>
-<p><b>Ingredientes:</b></p>
+
+<h3>Ingredientes</h3>
 <ul>
 <li>Pimienta negra molida</li>
 <li>Sal de mesa</li>
@@ -103,25 +90,31 @@ footer{
 <li>Ajo en polvo</li>
 <li>Semilla de eneldo</li>
 </ul>
-<p class="recomendado">Recomendado para: Pollo, Res y Cerdo</p>
-</div>
 
-<div class="tarjeta">
+<p class="recomendado">Recomendable para: Pollo, Res y Cerdo</p>
+</section>
+
+
+<section id="pescado">
 <h2>Sazonador de Pescado</h2>
-<p><b>Ingredientes:</b></p>
+
+<h3>Ingredientes</h3>
 <ul>
 <li>Pimienta negra</li>
 <li>Sal de mar</li>
-<li>Ajinomoto</li>
+<li>Ajimoto</li>
 <li>Ácido cítrico</li>
 <li>Laurel en polvo</li>
 </ul>
-<p class="recomendado">Recomendado para: Pescado y Pollo</p>
-</div>
 
-<div class="tarjeta">
+<p class="recomendado">Recomendable para: Pescado y Pollo</p>
+</section>
+
+
+<section id="cerdo">
 <h2>Sazonador de Cerdo</h2>
-<p><b>Ingredientes:</b></p>
+
+<h3>Ingredientes</h3>
 <ul>
 <li>Pimienta negra molida</li>
 <li>Achiote</li>
@@ -129,14 +122,9 @@ footer{
 <li>Sal de mesa</li>
 <li>Orégano</li>
 </ul>
-<p class="recomendado">Recomendado para: Cerdo, Res, Pollo y Pescado</p>
-</div>
 
-</div>
-
-<footer>
-© 2026 Chef Shallot - Sazonadores Especiales
-</footer>
+<p class="recomendado">Recomendable para: Cerdo, Res, Pollo y Pescado</p>
+</section>
 
 </body>
 </html>
